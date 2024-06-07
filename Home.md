@@ -1,4 +1,4 @@
-Welcome to the Mockfish wiki!
+### **Welcome to the Mockfish wiki!**
 
 Because nobody looks at this, it is probably a waste of time, but hey, why not!
 
