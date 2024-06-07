@@ -7,5 +7,7 @@ Because nobody looks at this, it is probably a waste of time, but hey, why not!
 
 Future versions:
 Implement web crawler and have Mockfish be playing online game for you on Chess.com or any other chess site 24/7.
+
 Add two player mode, be able to set up board, pretty much make an app out of it.
+
 Pivot into a neural network, probably using MCTS.
